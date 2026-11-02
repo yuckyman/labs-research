@@ -1,30 +1,30 @@
 ---
 title: "Introduction"
 authors:
-  - "Baidik Bhattacharya"
-  - "Prathama Banerjee"
+  - "Gonçalo Fernandes"
+  - "Karen Bennett"
 year: 2026
-journal: "Knowledge/Nation"
-doi: "10.1017/9781009596947.001"
-url: "https://doi.org/10.1017/9781009596947.001"
+journal: "Historicizing Linguistics and Language Learning in the Early Modern Period"
+doi: "10.4324/9781003092469-1"
+url: "https://doi.org/10.4324/9781003092469-1"
 lab: "neuro-interaction-innovation-lab"
 faculty:
-  - "Sylvia Bhattacharya"
+  - "Sarah Fernandes"
 tags:
   - "publication"
   - "neuro-interaction-innovation-lab"
 fulltext_available: false
 fulltext_source: "none"
-created: "2026-08-17T09:43:12.556450"
+created: "2026-11-02T19:17:31.185358"
 ---
 
 # Introduction
 
 ## Links
 
-- DOI: [10.1017/9781009596947.001](https://doi.org/10.1017/9781009596947.001)
-- URL: [Link](https://doi.org/10.1017/9781009596947.001)
+- DOI: [10.4324/9781003092469-1](https://doi.org/10.4324/9781003092469-1)
+- URL: [Link](https://doi.org/10.4324/9781003092469-1)
 
 ## Faculty
 
-- [[neuro-interaction-innovation-lab/faculty#sylvia-bhattacharya|Sylvia Bhattacharya]]
+- [[neuro-interaction-innovation-lab/faculty#sarah-fernandes|Sarah Fernandes]]
